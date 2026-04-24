@@ -1,0 +1,14 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NEXT_TELEMETRY_DISABLED = "1"
+  # Supabase Credentials (Added here for convenience during build)
+  NEXT_PUBLIC_SUPABASE_URL = "https://efptcbgrfbljwitwnczs.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVmcHRjYmdyZmJsandpdHduY3pzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU5MzUxMjUsImV4cCI6MjA5MTUxMTEyNX0.D9m4zZ3CxnbL14hw-lHb0hyaeQDjp24oM-XXnZLWtXY"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
